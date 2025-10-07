@@ -1,0 +1,61 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #0d0d0d, #1a1a1a);
+  color: #fff;
+  font-family: "Poppins", sans-serif;
+}
+
+.welcome-container {
+  text-align: center;
+  background: rgba(22, 22, 22, 0.9);
+  padding: 3rem 4rem;
+  border-radius: 16px;
+  box-shadow: 0 0 30px rgba(255, 60, 0, 0.4);
+  max-width: 450px;
+}
+
+h1 {
+  color: #ff8800;
+  margin-bottom: 1rem;
+  font-size: 1.8rem;
+}
+
+p {
+  color: #ccc;
+  margin-bottom: 2rem;
+  font-size: 1rem;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.btn {
+  padding: 0.8rem 1.5rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1rem;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.login-btn {
+  background-color: #ff8800;
+  color: white;
+}
+
+.register-btn {
+  background-color: #ff3c00;
+  color: white;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
